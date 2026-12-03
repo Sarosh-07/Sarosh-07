@@ -1,4 +1,4 @@
-# Hi, I'm Sarosh 👋
+# Hi, I'm Sarosh Farva👋
 
 I'm a B.Tech student specializing in Artificial Intelligence and Machine Learning. Along with my degree, I'm learning Cloud Computing and DevOps and exploring how different technologies are used to build and run real-world applications.
 
