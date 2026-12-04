@@ -1,60 +1,78 @@
-# Hi, I'm Sarosh Farva👋
+# Hi, I'm Sarosh Farva 👋
 
-I'm a B.Tech student specializing in Artificial Intelligence and Machine Learning. Along with my degree, I'm learning Cloud Computing and DevOps and exploring how different technologies are used to build and run real-world applications.
+### AI & ML Undergraduate | Python Developer | Exploring AWS Cloud & DevOps
 
-I like working on projects that help me understand concepts beyond the classroom. Most of my work so far has been around Python, AI-based applications, and web development. I'm also exploring AWS and cloud technologies as I continue learning.
+I'm a third-year B.Tech student specializing in Artificial Intelligence and Machine Learning at Aditya College of Engineering and Technology.
 
-### A little about me
+I enjoy building practical projects, exploring new technologies, and learning how AI and cloud computing can solve real-world problems.
 
-- 🎓 B.Tech – Artificial Intelligence and Machine Learning
-- ☁️ Learning Cloud Computing and DevOps
-- 🤖 Interested in AI and Machine Learning
-- 💻 Enjoy building projects and experimenting with new technologies
-- 📚 Always looking to learn something new and improve my skills
+## 🚀 About Me
 
-### Technologies I'm working with
+- 🎓 B.Tech student in Artificial Intelligence & Machine Learning
+- 💻 Interested in Python and Software Development
+- ☁️ Learning AWS Cloud Computing and DevOps
+- 🌐 Exploring Web Development and AI applications
+- 🛠️ Enjoy building practical projects
+- 📚 Always learning and improving my technical skills
 
-- **Programming:** Python, JavaScript, HTML
-- **AI & Application Development:** Streamlit, AI/ML concepts
-- **Web Development:** React
-- **Cloud:** AWS, Amazon S3
-- **Tools:** Git, GitHub, VS Code
-- **Currently learning:** Cloud Computing and DevOps
+## 💻 Technical Skills
 
-### Some of my projects
+**Programming:** Python, C, JavaScript
 
-**AI Resume Analyzer**
+**Web Development:** HTML, CSS, React
 
-A Python and Streamlit project designed to analyze resumes, provide improvement suggestions, and support resume-related questions through an AI chatbot.
+**AI & ML:** Machine Learning Fundamentals, Streamlit
 
-[View project](https://github.com/Sarosh-07/ai-resume-analyzer)
+**Cloud:** AWS, Amazon S3
 
-**PondProof AI**
+**Tools:** Git, GitHub, VS Code
 
-An AI-based project focused on aquaculture incident investigation and digital twin concepts.
+## 🌟 Featured Projects
 
-[View project](https://github.com/Sarosh-07/pondproof-ai)
+### 1. ECHO VAULT
+A personal portfolio project focused on interactive experiences and creative digital storytelling.
 
-**ECHO VAULT**
+### 2. AI Resume Analyzer
+An AI-based project exploring resume analysis.
 
-A digital museum created to represent my journey into technology.
+### 3. PondProof AI
+An AI-focused project.
 
-[View project](https://github.com/Sarosh-07/echo-vault)
+### 4. Static Website Hosting using AWS S3
+A cloud computing project demonstrating static website hosting using Amazon S3.
 
-**S3 Static Website**
+### 5. LifePilot AI
+An AI-based application project.
 
-A static website hosted using Amazon S3 as part of my cloud learning.
+## ☁️ AWS & Cloud Learning
 
-[View project](https://github.com/Sarosh-07/S3-static-website)
+- Amazon S3
+- AWS Cloud Fundamentals
+- Static Website Hosting
+- Exploring Cloud Architecture
+- Learning DevOps concepts
 
-**LifePilot AI**
+## 📜 Certifications & Learning
 
-A personal task and decision assistant project that I'm developing to explore practical AI applications.
+- Python Programming
+- Web Developer
+- HTML and CSS
+- C Programming
+- AWS Cloud Practitioner – In Progress
+- AI-ML Fundamentals – In Progress
 
-[View project](https://github.com/Sarosh-07/24P31A4262_DriveReady_OPC_2026)
+## 🎯 Current Goals
 
-### What I'm focusing on now
+- Improve my AI and Machine Learning skills
+- Build more real-world projects
+- Gain practical AWS experience
+- Improve my software development skills
+- Contribute to the developer community
 
-I'm currently improving my programming skills, learning more about AWS and cloud infrastructure, and studying DevOps practices. I want to keep building projects, understand the technologies behind them, and gradually take on more challenging problems.
+## 🤝 Connect With Me
 
-Thanks for stopping by my profile!
+- GitHub: [@Sarosh-07](https://github.com/Sarosh-07)
+
+---
+
+⭐ Thanks for visiting my profile! Always open to learning, building, and exploring new technologies.
